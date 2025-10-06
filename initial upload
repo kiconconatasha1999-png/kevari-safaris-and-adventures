@@ -1,0 +1,100 @@
+node_modules
+build
+.env
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+{
+  "name": "kevari-safaris",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.4.8"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  }
+}
+
+# Kevari Safaris & Adventures — Deployable Website
+
+This repository contains a ready-to-run React + Tailwind static website for **Kevari Safaris & Adventures** (founder: Kelvin Muhanguzi).
+
+## What is included
+- React single-page app with Tours, Gallery, Booking, Contact, Reviews.
+- Client-side **photo upload** (stores images in the visitor's browser via localStorage).
+- **Admin panel** (default password `kevariadmin`) to upload photos and export messages (messages are saved in browser localStorage and can be exported as JSON).
+- Comments/reviews saved locally (visitor's browser).
+
+## How to run locally (easy)
+1. Install Node.js (v16+ recommended).
+2. In this project folder, run:
+```bash
+npm install
+npm start
+```
+3. Open `http://localhost:3000`.
+
+## One-click deploy to Vercel
+1. Create a free GitHub account: https://github.com/join
+2. Create a new **public** repository and push this project, or:
+   - Upload the project files to a new GitHub repository via the web UI.
+3. Sign up at https://vercel.com using your GitHub account.
+4. In Vercel, choose **Import Git Repository**, select your new repo and click Deploy. Vercel will build and provide a live URL.
+
+## Notes & next steps
+- This starter stores uploaded photos, bookings and messages in the browser only. To receive emails or persist data across devices you can:
+  - Connect a serverless backend (e.g. Firebase, Supabase, or a simple API) — I can help set this up.
+  - Connect Cloudinary for image hosting (recommended for lots of photos).
+- Default admin password is `kevariadmin`. Change it in the code if you publish publicly.
+
+## Contact details pre-filled
+- Phones: 0708867610, 0780300176
+- Email: muhanguzikelvin626@gmail.com
+
+---
+
+If you want, I can now:
+- Create a ZIP of this project for you to download (recommended if you don't want to use GitHub yet).
+- Or guide you step-by-step to create a GitHub account and deploy to Vercel (I can provide exact clicks and screenshots).
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/**/*.{js,jsx,ts,tsx}",
+    "./public/index.html"
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
